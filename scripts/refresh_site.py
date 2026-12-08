@@ -18,6 +18,7 @@ PUBLIC_FILES = (
     "replay.css",
     ".nojekyll",
     "assets/replay-data.json",
+    "assets/social-preview-3d-v1.jpg",
     "vendor/three/three.module.js",
     "vendor/three/three.core.js",
     "vendor/three/OrbitControls.js",
