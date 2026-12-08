@@ -1,13 +1,13 @@
 {
   "team_repository": "https://github.com/DhruvBisla/drone-vehicle-following",
-  "site_source_commit": "4fd9f78cdafb62483a27496bf6694e78088b350b",
+  "site_source_commit": "28dc77116af3a9416a31380f84c43e3162a7216c",
   "site_source_files_dirty": false,
   "recorded_numerical_source_commit": "4cfd73ad3ca2954781333dc8a67394d408279c95",
   "files_sha256": {
     "index.html": "7450be8c47ccfebfeffcd0beba657d100a46259eaa1f63518fd5591094837d31",
     "site.css": "712c7c68d0297cd24cf2928fa0120d181262edf8249d6566eb9ddcbb42762691",
     "site.js": "8c51a61d06b1d455fd318014ec7390b6d17f89b9f9bcb207a16e4270c07488bd",
-    "replay.js": "865e5a422a6ca2a47f4ae0131809b0855d25a3f423f6fac33d8a4b0e4816a6c3",
+    "replay.js": "ce0ef9407d8b89ca3b063f17cef4eab6cea8874b43ce2b4e3c229d9dca81ff67",
     "replay.css": "a955821b58bb96d6cd7144fe82867246a0688698835add428bbeb491e972b771",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "assets/replay-data.json": "92e091809cd9cc67d6a362a89da7323f2568a220b1dd6f7ffd3ac58ab1ebcd9f",
