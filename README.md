@@ -8,7 +8,9 @@ The controller, experiments, and development history live in the [team repositor
 
 **[Open the project website](https://yuc-0423.github.io/drone-vehicle-following-site/)**
 
-GitHub Pages deployment and live browser checks passed on December 8, 2026, including recorded-data loading, route/information filters, separation notices, and animation pause/play. The paper and presentation links remain unavailable until their deliverables are published.
+GitHub Pages deployment and live browser checks passed on December 8, 2026, including recorded-data loading, route/information filters, separation notices, and animation pause/play.
+
+Working documents: [Overleaf draft](https://www.overleaf.com/project/6b187b8087bd32410a582982) · [Google Slides](https://docs.google.com/presentation/d/1VTTqR0EXazS3EvU7g2CmE3vwJXC13ULKCXXcRMNnNPQ/edit). The final paper PDF and presentation recording remain pending.
 
 ## Preview and refresh
 
