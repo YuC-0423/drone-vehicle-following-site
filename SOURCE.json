@@ -1,0 +1,17 @@
+{
+  "team_repository": "https://github.com/DhruvBisla/drone-vehicle-following",
+  "site_source_commit": "aa20fc7b919dc7f21f6f57b46321d01b06e04f18",
+  "site_source_files_dirty": false,
+  "recorded_numerical_source_commit": "4cfd73ad3ca2954781333dc8a67394d408279c95",
+  "files_sha256": {
+    "index.html": "e5502834c34668631e4bc0f0d060d4ed38af3cb4baadf047e964f1640a2f3788",
+    "site.css": "7fc77a1d6bbb439a4605d74d0984bc29fe9bcae90cd903169bcded26ed351858",
+    "site.js": "cb84f6650c7ef098bd0a5883e26737a6bfe4c37b6a4d5cf5b7f8a54ec0e96759",
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "assets/project-results.json": "ac13b1772e4afee50b79c6835a67e24a1e478f1eee59fd4f0baabfc940667a91",
+    "assets/tracking-preview.gif": "002b80dfe9fcab1a7146939d5486fe833e2eddaf06c183af416d3d5756e304f8",
+    "assets/tracking-preview.png": "af8305293d2de210795ebdae216e0ee68d7366bf2b849f22f308c9510ffa3820",
+    "assets/controller-comparison.png": "ab48f6841738d8fa4e204f79e37a90037a39bb87047f6b1b1d186d48bdeef8fd",
+    "assets/controller-comparison.pdf": "a93fbeac7f8d2a358da4088ac9bad8eca94d493e177761630793cb1bf7082a69"
+  }
+}
