@@ -16,6 +16,9 @@ PUBLIC_FILES = (
     "site.js",
     "replay.js",
     "replay.css",
+    "delay-demo.html",
+    "delay-demo.js",
+    "delay-demo.css",
     ".nojekyll",
     "assets/replay-data.json",
     "assets/mujoco-scene.json",
@@ -31,6 +34,12 @@ PUBLIC_FILES = (
     "assets/tracking-preview.png",
     "assets/controller-comparison.png",
     "assets/controller-comparison.pdf",
+    "assets/delay-demo/comparison.json",
+    "assets/delay-demo/export-validation.json",
+    "assets/delay-demo/corruption-checks.json",
+    "assets/delay-demo/offline.html",
+    "assets/delay-demo/smooth_lane_change.xml",
+    "assets/delay-demo/speed_weave.xml",
 )
 TEAM_REPOSITORY = "https://github.com/DhruvBisla/drone-vehicle-following"
 
@@ -59,6 +68,15 @@ def main():
         parser.error("Expected schema_version 1 and a results array")
     if results.get("paper_url") is not None:
         parser.error("Paper publication is paused; review the allowlist before exposing a PDF")
+    demo = json.loads(content["assets/delay-demo/comparison.json"])
+    if demo.get("kind") != "audited recorded CV/CTRV comparison" or len(demo.get("routes", [])) != 2:
+        parser.error("Expected the audited two-route CV/CTRV comparison")
+    for route in demo["routes"]:
+        if set(route["runs"]) != {"current_cv", "causal_ctrv"}:
+            parser.error("Expected the matched CV/CTRV pair")
+        for run in route["runs"].values():
+            if run.get("delay_s") != 0.2 or not run["checks"].get("command_event_mapping_passed"):
+                parser.error("Expected verified 200 ms execution-delay recordings")
 
     env = dict(os.environ)
     env.pop("GIT_CONFIG_COUNT", None)

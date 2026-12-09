@@ -1,14 +1,17 @@
 {
   "team_repository": "https://github.com/DhruvBisla/drone-vehicle-following",
   "site_source_commit": "28dc77116af3a9416a31380f84c43e3162a7216c",
-  "site_source_files_dirty": false,
+  "site_source_files_dirty": true,
   "recorded_numerical_source_commit": "4cfd73ad3ca2954781333dc8a67394d408279c95",
   "files_sha256": {
-    "index.html": "7450be8c47ccfebfeffcd0beba657d100a46259eaa1f63518fd5591094837d31",
+    "index.html": "0bff080853a6f5bbc94344673603ce5af83d147901f8cd56f32a543ec535efa0",
     "site.css": "712c7c68d0297cd24cf2928fa0120d181262edf8249d6566eb9ddcbb42762691",
     "site.js": "8c51a61d06b1d455fd318014ec7390b6d17f89b9f9bcb207a16e4270c07488bd",
     "replay.js": "ce0ef9407d8b89ca3b063f17cef4eab6cea8874b43ce2b4e3c229d9dca81ff67",
     "replay.css": "a955821b58bb96d6cd7144fe82867246a0688698835add428bbeb491e972b771",
+    "delay-demo.html": "a63288c3de6735a1d429e75518e3c61a72b23df60582babf56d52d5b9cd87bd9",
+    "delay-demo.js": "a4d9e46c8b452b2b2fad961d786e37c8035ab34b971e4776cb132903e131c9ee",
+    "delay-demo.css": "372212daf7e4252c2b6fadddec8bbcfe85e1955a3dffef978771db222b2b0662",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "assets/replay-data.json": "92e091809cd9cc67d6a362a89da7323f2568a220b1dd6f7ffd3ac58ab1ebcd9f",
     "assets/mujoco-scene.json": "8629e7804d0dfe28eb62f6230136f3eb9c411bea21ba89afb7c5d9e1b9fbea9e",
@@ -23,6 +26,12 @@
     "assets/tracking-preview.gif": "002b80dfe9fcab1a7146939d5486fe833e2eddaf06c183af416d3d5756e304f8",
     "assets/tracking-preview.png": "af8305293d2de210795ebdae216e0ee68d7366bf2b849f22f308c9510ffa3820",
     "assets/controller-comparison.png": "ab48f6841738d8fa4e204f79e37a90037a39bb87047f6b1b1d186d48bdeef8fd",
-    "assets/controller-comparison.pdf": "a93fbeac7f8d2a358da4088ac9bad8eca94d493e177761630793cb1bf7082a69"
+    "assets/controller-comparison.pdf": "a93fbeac7f8d2a358da4088ac9bad8eca94d493e177761630793cb1bf7082a69",
+    "assets/delay-demo/comparison.json": "ba223c67f05e1fc65af820397728a4cc72458164ac5fa911287efd1d539d5af2",
+    "assets/delay-demo/export-validation.json": "bde18fb662ef7220a2be1e3b3c2b45ba295bbf24ff32286a98fd4d9bf8736427",
+    "assets/delay-demo/corruption-checks.json": "da44dd99d4599e38d6a1c0322bbb096ce99b389152c71e32eadcf7dc487891ba",
+    "assets/delay-demo/offline.html": "2c761010592cf36423b43487790325bfef37912439a42b7dd6d0167d4827e606",
+    "assets/delay-demo/smooth_lane_change.xml": "bff7a58be7443e67d2a3099edb3dbd723b99322687d3badce3f94df4b12f0c94",
+    "assets/delay-demo/speed_weave.xml": "b2576b813db2f0accf8a678c131007d02440eac6277b224d5ca452210bee0009"
   }
 }
